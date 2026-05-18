@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  backend:
+    image: node:18
+    environment:
+      DB_HOST: db
+
+  db:
+    image: mysql:8
+    environment:
+      MYSQL_ROOT_PASSWORD: root
